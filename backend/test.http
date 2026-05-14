@@ -1,0 +1,79 @@
+### SIGNUP
+POST http://localhost:5000/api/auth/signup
+Content-Type: application/json
+
+{
+  "email": "secure@gmail.com",
+  "password": "123456"
+}
+
+
+
+### LOGIN
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "secure@gmail.com",
+  "password": "123456"
+}
+### CREATE PRODUCT
+POST http://localhost:5000/api/products
+Content-Type: application/json
+
+{
+  "name": "Nike Shoes",
+  "category": "Men",
+  "price": 120,
+  "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+  "description": "Comfortable running shoes"
+}
+### get all products
+GET http://localhost:5000/api/products
+
+
+### UPDATE  
+PUT http://localhost:5000/api/products/69fb00e7954ae382b12e7a41
+Content-Type: application/json
+
+{
+  "price": 150,
+  "name": "Updated Nike Shoes"
+}
+### DELETE 
+DELETE http://localhost:5000/api/products/69fb00e7954ae382b12e7a41
+
+### MEN PRODUCT
+POST http://localhost:5000/api/products
+Content-Type: application/json
+
+{
+  "name": "Men Watch",
+  "category": "Men",
+  "price": 90,
+  "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
+  "description": "Luxury watch"
+}
+
+### WOMEN PRODUCT
+POST http://localhost:5000/api/products
+Content-Type: application/json
+
+{
+  "name": "Women Bag",
+  "category": "Women",
+  "price": 150,
+  "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7",
+  "description": "Elegant handbag"
+}
+### KIDS PRODUCT
+POST http://localhost:5000/api/products
+Content-Type: application/json
+
+{
+  "name": "Kids Sneakers",
+  "category": "Kids",
+  "price": 60,
+  "image": "https://images.unsplash.com/photo-1514989940723-e8e51635b782",
+  "description": "Comfortable kids shoes"
+}
